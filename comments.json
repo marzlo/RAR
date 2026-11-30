@@ -178,6 +178,12 @@
     "text": "RD need to fill in the missing fields:\n1. Summary: No class tag (the main question is about Atlantis Mid → [Atl-M]). Document ID written as \"CFTS _015\" with a file-version suffix. [R5] conflicts with \"R6 release\" in the same title.\n3. STLA Requirement ID: Format differs from STLA numeric IDs\n4. Description: Mixes Atl-M and Atl-H in one ticket; does not name the vehicles or DBC files checked",
     "by": "Nick",
     "at": "2026-11-26T05:45:24.118Z"
+   },
+   {
+    "id": "mx2u4w6vrg2h",
+    "text": "The message has been posted from Jira to STLA",
+    "by": "Olivia",
+    "at": "2026-11-30T05:36:16.375Z"
    }
   ],
   "NR1L-12932": [
@@ -1033,6 +1039,6 @@
    }
   ]
  },
- "updated_at": "2026-11-27T03:42:50.139Z",
- "updated_by": "Nick"
+ "updated_at": "2026-11-30T05:36:16.851Z",
+ "updated_by": "Olivia"
 }
