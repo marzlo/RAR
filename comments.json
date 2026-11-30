@@ -1197,8 +1197,16 @@
     "by": "Melody",
     "at": "2026-11-30T08:50:48.572Z"
    }
+  ],
+  "NR1LD-1590": [
+   {
+    "id": "mx3156qllgbs",
+    "text": "RTC ticket created (RAR ID:64699)",
+    "by": "Melody",
+    "at": "2026-11-30T08:52:27.357Z"
+   }
   ]
  },
- "updated_at": "2026-11-30T08:50:49.027Z",
+ "updated_at": "2026-11-30T08:52:27.821Z",
  "updated_by": "Melody"
 }
