@@ -800,6 +800,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag ([Atl-H]/[Atl-M]/[Core]/[SWPack])\n3. STLA Requirement ID: not a requirement ID. §5.2.2.90 is quoted; add the requirement ID for DID $F10B\n4. Description: \"MID 2261\" is not explained (another CDD? another vehicle?). \"If I will consider the HDCC/DT it will loss the Data\" is unclear. STLA rejected and asked whether the payload can differ by assembly line, showing the conflict was not understood. Embedded images are broken blob links (same images are attached)",
     "by": "Nick",
     "at": "2026-11-26T09:03:39.422Z"
+   },
+   {
+    "id": "mx32qiw7xy6g",
+    "text": "The message has been posted from STLA to Jira.",
+    "by": "Olivia",
+    "at": "2026-11-30T09:37:02.503Z"
    }
   ],
   "NR1LD-1234": [
@@ -1239,6 +1245,6 @@
    }
   ]
  },
- "updated_at": "2026-11-30T08:57:15.344Z",
+ "updated_at": "2026-11-30T09:37:03.042Z",
  "updated_by": "Olivia"
 }
