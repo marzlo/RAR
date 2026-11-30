@@ -1,7 +1,7 @@
 {
- "imported": "2026-11-30T06:04:16.248Z",
+ "imported": "2026-11-30T09:28:42.745Z",
  "by": "Olivia",
- "source": "RAR (include done) (1).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3287,6 +3287,74 @@
   "64612": {
    "status": "Analysis",
    "spec": "CFTS024"
+  },
+  "64678": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64679": {
+   "status": "Submitted",
+   "spec": "CFTS_015"
+  },
+  "64680": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64681": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64682": {
+   "status": "Submitted",
+   "spec": "CFTS_015"
+  },
+  "64683": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64684": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
+  },
+  "64685": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64686": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
+  },
+  "64687": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
+  },
+  "64688": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64689": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64690": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64691": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64692": {
+   "status": "Submitted",
+   "spec": "CFTS_085"
+  },
+  "64694": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
+  },
+  "64695": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
   }
  }
 }
