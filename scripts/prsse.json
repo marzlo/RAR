@@ -1,7 +1,7 @@
 {
- "imported": "2026-11-27T04:27:34.235Z",
- "by": "Nick",
- "source": "RAR (include done) (10).csv (uploaded from the dashboard)",
+ "imported": "2026-11-30T01:50:03.776Z",
+ "by": "Olivia",
+ "source": "RAR (include done).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2993,7 +2993,7 @@
    "spec": "CFTS009"
   },
   "61940": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "VF654"
   },
   "61964": {
@@ -3061,7 +3061,7 @@
    "spec": "CFTS012"
   },
   "63251": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS011"
   },
   "63364": {
@@ -3137,11 +3137,11 @@
    "spec": "VF551_V33"
   },
   "63646": {
-   "status": "RAR Rejected",
+   "status": "Solution Proposed",
    "spec": "CS.00102"
   },
   "63719": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "cs.00102"
   },
   "63768": {
@@ -3149,7 +3149,7 @@
    "spec": "CS.00099"
   },
   "63815": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS013_26PI1.5, CS.00263"
   },
   "63816": {
@@ -3165,7 +3165,7 @@
    "spec": "CS.00212"
   },
   "63846": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS039"
   },
   "63939": {
