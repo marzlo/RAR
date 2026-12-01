@@ -610,6 +610,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: Does not start with [RAR].\n3. STLA Requirement ID: STLA cannot trace \"VF_ID\" numbers. Use the STLA requirement ID from the VF664 document\n4. Description: The findings are specific, but there is no requirement text and no question.",
     "by": "Nick",
     "at": "2026-11-27T02:39:52.856Z"
+   },
+   {
+    "id": "mx4a5wmripug",
+    "text": "Karuppiah has posted a new comment in Jira.",
+    "by": "Olivia",
+    "at": "2026-12-01T05:52:43.635Z"
    }
   ],
   "NR1LD-1298": [
@@ -1283,6 +1289,6 @@
    }
   ]
  },
- "updated_at": "2026-12-01T05:52:12.857Z",
+ "updated_at": "2026-12-01T05:52:44.132Z",
  "updated_by": "Olivia"
 }
