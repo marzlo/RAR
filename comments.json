@@ -760,6 +760,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag (table says AtlHi → likely [Atl-H]). \"DTC Queries\" does not name the DTC. Spaces between tags\n2. Document ID\n3. STLA Requirement ID",
     "by": "Nick",
     "at": "2026-11-26T07:06:29.774Z"
+   },
+   {
+    "id": "mx4a1etaqnpb",
+    "text": "Shawn has posted a new response on Jira.",
+    "by": "Olivia",
+    "at": "2026-12-01T05:49:13.918Z"
    }
   ],
   "NR1L-16996": [
@@ -1265,6 +1271,6 @@
    }
   ]
  },
- "updated_at": "2026-12-01T02:10:41.464Z",
+ "updated_at": "2026-12-01T05:49:14.499Z",
  "updated_by": "Olivia"
 }
