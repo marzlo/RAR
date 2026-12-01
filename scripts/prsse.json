@@ -1,7 +1,7 @@
 {
- "imported": "2026-11-30T09:28:42.745Z",
+ "imported": "2026-12-01T01:39:00.533Z",
  "by": "Olivia",
- "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (3).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2993,7 +2993,7 @@
    "spec": "CFTS009"
   },
   "61940": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "VF654"
   },
   "61964": {
@@ -3069,7 +3069,7 @@
    "spec": "CFTS011"
   },
   "63365": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS011"
   },
   "63399": {
@@ -3077,7 +3077,7 @@
    "spec": "SYS1_KPI_R1L-R_Rev2 - KPI-31"
   },
   "63400": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS039, VF174"
   },
   "63445": {
@@ -3113,7 +3113,7 @@
    "spec": "CS.00038"
   },
   "63560": {
-   "status": "Solution Proposed",
+   "status": "Submitted",
    "spec": "CFTS044"
   },
   "63603": {
@@ -3213,7 +3213,7 @@
    "spec": "SYS1_KPI_R1L-R_Rev2 -"
   },
   "64246": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS086 (LID 1.80)"
   },
   "64288": {
@@ -3273,7 +3273,7 @@
    "spec": "VF668"
   },
   "64540": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS0019"
   },
   "64559": {
@@ -3289,72 +3289,104 @@
    "spec": "CFTS024"
   },
   "64678": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64679": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS_015"
   },
   "64680": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64681": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64682": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS_015"
   },
   "64683": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64684": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "64685": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64686": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "64687": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "64688": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64689": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64690": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64691": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64692": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_085"
   },
   "64694": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "64695": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
+  },
+  "64696": {
+   "status": "Analysis",
+   "spec": "CFTS_022"
+  },
+  "64697": {
+   "status": "Analysis",
+   "spec": "CFTS_022"
+  },
+  "64698": {
+   "status": "Analysis",
+   "spec": "CFTS_085"
+  },
+  "64699": {
+   "status": "Analysis",
+   "spec": "CFTS_085"
+  },
+  "64700": {
+   "status": "Analysis",
+   "spec": "CFTS_022"
+  },
+  "64701": {
+   "status": "Analysis",
+   "spec": "CFTS_085"
+  },
+  "64702": {
+   "status": "Analysis",
+   "spec": "CFTS_085"
+  },
+  "64703": {
+   "status": "Analysis",
+   "spec": "CFTS_021"
   }
  }
 }
