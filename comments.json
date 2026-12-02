@@ -622,6 +622,12 @@
     "text": "Karuppiah has posted a new comment in Jira.",
     "by": "Olivia",
     "at": "2026-12-01T05:52:43.635Z"
+   },
+   {
+    "id": "mx5hhd4yw9p0",
+    "text": "The message has been posted from Jira to STLA",
+    "by": "Nick",
+    "at": "2026-12-02T02:05:21.730Z"
    }
   ],
   "NR1LD-1298": [
@@ -1317,6 +1323,6 @@
    }
   ]
  },
- "updated_at": "2026-12-02T02:03:59.141Z",
+ "updated_at": "2026-12-02T02:05:22.335Z",
  "updated_by": "Nick"
 }
