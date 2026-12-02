@@ -1327,8 +1327,16 @@
     "by": "Clara",
     "at": "2026-12-02T01:55:50.558Z"
    }
+  ],
+  "NR1LD-1624": [
+   {
+    "id": "mx5ihp8sxf06",
+    "text": "STLA feedback copied from RTC to Jira",
+    "by": "Nick",
+    "at": "2026-12-02T02:33:37.036Z"
+   }
   ]
  },
- "updated_at": "2026-12-02T02:09:12.141Z",
- "updated_by": "Clara"
+ "updated_at": "2026-12-02T02:33:37.047Z",
+ "updated_by": "Nick"
 }
