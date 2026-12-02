@@ -1383,8 +1383,16 @@
     "by": "Nick",
     "at": "2026-12-02T05:24:54.016Z"
    }
+  ],
+  "NR1LD-1610": [
+   {
+    "id": "mx5sfgehkjbm",
+    "text": "RTC ticket created (RAR ID: 64815)",
+    "by": "Olivia",
+    "at": "2026-12-02T07:11:48.425Z"
+   }
   ]
  },
- "updated_at": "2026-12-02T06:26:01.458Z",
- "updated_by": "Nick"
+ "updated_at": "2026-12-02T07:11:48.913Z",
+ "updated_by": "Olivia"
 }
