@@ -1439,8 +1439,16 @@
     "by": "Clara",
     "at": "2026-12-02T07:16:48.233Z"
    }
+  ],
+  "NR1LD-1607": [
+   {
+    "id": "mx5smh2dftvw",
+    "text": "RTC ticket created (RAR ID: 64819)",
+    "by": "Clara",
+    "at": "2026-12-02T07:17:15.877Z"
+   }
   ]
  },
- "updated_at": "2026-12-02T07:16:48.896Z",
+ "updated_at": "2026-12-02T07:17:16.356Z",
  "updated_by": "Clara"
 }
