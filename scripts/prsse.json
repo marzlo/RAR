@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-02T01:15:49.962Z",
- "by": "Olivia",
- "source": "RAR (include done).csv (uploaded from the dashboard)",
+ "imported": "2026-12-02T06:59:47.708Z",
+ "by": "Nick",
+ "source": "RAR (include done) (3).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3117,7 +3117,7 @@
    "spec": "CFTS044"
   },
   "63603": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "CS.00102"
   },
   "63606": {
@@ -3153,7 +3153,7 @@
    "spec": "CFTS013_26PI1.5, CS.00263"
   },
   "63816": {
-   "status": "Solution Proposed",
+   "status": "Submitted",
    "spec": "CS.00093"
   },
   "63823": {
@@ -3281,7 +3281,7 @@
    "spec": "VF665"
   },
   "64560": {
-   "status": "RAR Rejected",
+   "status": "Submitted",
    "spec": "VF664"
   },
   "64612": {
@@ -3391,6 +3391,30 @@
   "64753": {
    "status": "Submitted",
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
+  },
+  "64803": {
+   "status": "Submitted",
+   "spec": "CFTS_015, VF230"
+  },
+  "64804": {
+   "status": "Submitted",
+   "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
+  },
+  "64805": {
+   "status": "Submitted",
+   "spec": "CFTS_009"
+  },
+  "64806": {
+   "status": "Submitted",
+   "spec": "R1LR_Atl-H_26PI1.5 Mar Release-Activation and Configuration_CFTS_044_Vehicle Controls"
+  },
+  "64811": {
+   "status": "Submitted",
+   "spec": "CFTS015"
+  },
+  "64812": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
   }
  }
 }
