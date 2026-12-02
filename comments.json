@@ -718,6 +718,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag ([Atl-H]/[Atl-M]/[Core]/[SWPack])",
     "by": "Nick",
     "at": "2026-11-26T06:20:13.456Z"
+   },
+   {
+    "id": "mx5hmajl6992",
+    "text": "STLA feedback copied from RTC to Jira",
+    "by": "Clara",
+    "at": "2026-12-02T02:09:11.649Z"
    }
   ],
   "NR1L-15667": [
@@ -1323,6 +1329,6 @@
    }
   ]
  },
- "updated_at": "2026-12-02T02:05:22.335Z",
- "updated_by": "Nick"
+ "updated_at": "2026-12-02T02:09:12.141Z",
+ "updated_by": "Clara"
 }
