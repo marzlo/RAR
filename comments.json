@@ -1292,6 +1292,12 @@
     "text": "This ticket did not follow the template",
     "by": "Melody",
     "at": "2026-11-30T09:38:27.774Z"
+   },
+   {
+    "id": "mx5hfl23dbms",
+    "text": "RTC ticket created (RAR ID: 64803)",
+    "by": "Nick",
+    "at": "2026-12-02T02:03:58.683Z"
    }
   ],
   "NR1L-18069": [
@@ -1311,6 +1317,6 @@
    }
   ]
  },
- "updated_at": "2026-12-02T01:55:51.067Z",
- "updated_by": "Clara"
+ "updated_at": "2026-12-02T02:03:59.141Z",
+ "updated_by": "Nick"
 }
