@@ -1407,8 +1407,16 @@
     "by": "Olivia",
     "at": "2026-12-02T07:13:32.107Z"
    }
+  ],
+  "NR1LD-1604": [
+   {
+    "id": "mx5sidot7e2x",
+    "text": "RTC ticket created（ID：64818）",
+    "by": "Nick",
+    "at": "2026-12-02T07:14:04.877Z"
+   }
   ]
  },
- "updated_at": "2026-12-02T07:13:32.564Z",
- "updated_by": "Olivia"
+ "updated_at": "2026-12-02T07:14:05.344Z",
+ "updated_by": "Nick"
 }
