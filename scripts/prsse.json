@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-01T10:05:08.745Z",
- "by": "Melody",
- "source": "RAR (include done).csv (uploaded from the dashboard)",
+ "imported": "2026-12-02T00:42:04.602Z",
+ "by": "Nick",
+ "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3013,7 +3013,7 @@
    "spec": "CS.00102"
   },
   "62518": {
-   "status": "Solution Proposed",
+   "status": "Submitted",
    "spec": "CFTS057"
   },
   "62606": {
@@ -3041,7 +3041,7 @@
    "spec": "CFTS084"
   },
   "62984": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS026"
   },
   "62985": {
@@ -3387,6 +3387,10 @@
   "64703": {
    "status": "Analysis",
    "spec": "CFTS_021"
+  },
+  "64753": {
+   "status": "Submitted",
+   "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   }
  }
 }
