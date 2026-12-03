@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-03T05:54:07.064Z",
+ "imported": "2026-12-03T09:35:47.382Z",
  "by": "Nick",
- "source": "RAR (include done) (5).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3281,7 +3281,7 @@
    "spec": "VF665"
   },
   "64560": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF664"
   },
   "64612": {
@@ -3421,7 +3421,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64815": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64816": {
@@ -3447,6 +3447,18 @@
   "64821": {
    "status": "Analysis",
    "spec": "CFTS012_26PI3.5_PJ3U"
+  },
+  "64859": {
+   "status": "Submitted",
+   "spec": "CS.00102"
+  },
+  "64861": {
+   "status": "Submitted",
+   "spec": "CFTS_074"
+  },
+  "64866": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
   }
  }
 }
