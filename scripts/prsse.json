@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-02T07:00:16.158Z",
- "by": "Clara",
- "source": "RAR (include done).csv (uploaded from the dashboard)",
+ "imported": "2026-12-03T00:36:54.955Z",
+ "by": "Nick",
+ "source": "RAR (include done) (4).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3013,7 +3013,7 @@
    "spec": "CS.00102"
   },
   "62518": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS057"
   },
   "62606": {
@@ -3069,7 +3069,7 @@
    "spec": "CFTS011"
   },
   "63365": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS011"
   },
   "63399": {
@@ -3113,7 +3113,7 @@
    "spec": "CS.00038"
   },
   "63560": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044"
   },
   "63603": {
@@ -3125,7 +3125,7 @@
    "spec": "CS.00102"
   },
   "63608": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CS.00102"
   },
   "63610": {
@@ -3137,11 +3137,11 @@
    "spec": "VF551_V33"
   },
   "63646": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CS.00102"
   },
   "63719": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "cs.00102"
   },
   "63768": {
@@ -3149,11 +3149,11 @@
    "spec": "CS.00099"
   },
   "63815": {
-   "status": "RAR Accepted",
+   "status": "Closed",
    "spec": "CFTS013_26PI1.5, CS.00263"
   },
   "63816": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CS.00093"
   },
   "63823": {
@@ -3173,7 +3173,7 @@
    "spec": ""
   },
   "63975": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "63976": {
@@ -3221,7 +3221,7 @@
    "spec": "CFTS020"
   },
   "64418": {
-   "status": "RAR Rejected",
+   "status": "Closed",
    "spec": "CS.00102"
   },
   "64419": {
@@ -3241,7 +3241,7 @@
    "spec": "CFTS_022"
   },
   "64471": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS041"
   },
   "64472": {
@@ -3281,7 +3281,7 @@
    "spec": "VF665"
   },
   "64560": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF664"
   },
   "64612": {
@@ -3389,32 +3389,64 @@
    "spec": "CFTS_021"
   },
   "64753": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   },
   "64803": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "CFTS_015, VF230"
   },
   "64804": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   },
   "64805": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_009"
   },
   "64806": {
-   "status": "Submitted",
+   "status": "RAR Accepted",
    "spec": "R1LR_Atl-H_26PI1.5 Mar Release-Activation and Configuration_CFTS_044_Vehicle Controls"
   },
   "64811": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS015"
   },
   "64812": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
+  },
+  "64814": {
+   "status": "Analysis",
+   "spec": "CFTS012_26PI3.5_PJ3U"
+  },
+  "64815": {
+   "status": "Analysis",
+   "spec": "CFTS012_26PI3.5_PJ3U"
+  },
+  "64816": {
+   "status": "RAR Rejected",
+   "spec": "CFTS032_26PI3.5_PJ3U"
+  },
+  "64817": {
+   "status": "Solution Proposed",
+   "spec": "CFTS012_26PI3.5_PJ3U"
+  },
+  "64818": {
+   "status": "Solution Proposed",
+   "spec": "CFTS012_26PI3.5_PJ3U"
+  },
+  "64819": {
+   "status": "RAR Rejected",
+   "spec": "CFTS032_26PI3.5_PJ3U"
+  },
+  "64820": {
+   "status": "RAR Rejected",
+   "spec": "CFTS032_26PI3.5_PJ3U"
+  },
+  "64821": {
+   "status": "Analysis",
+   "spec": "CFTS012_26PI3.5_PJ3U"
   }
  }
 }
