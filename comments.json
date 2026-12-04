@@ -646,6 +646,12 @@
     "text": "The message has been posted from Jira to STLA",
     "by": "Nick",
     "at": "2026-12-02T02:05:21.730Z"
+   },
+   {
+    "id": "mx8fp5yuj7wh",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-04T03:38:44.982Z"
    }
   ],
   "NR1LD-1298": [
@@ -1601,6 +1607,6 @@
    }
   ]
  },
- "updated_at": "2026-12-04T02:53:04.249Z",
+ "updated_at": "2026-12-04T03:38:45.708Z",
  "updated_by": "Nick"
 }
