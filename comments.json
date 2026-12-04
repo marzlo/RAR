@@ -148,6 +148,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag (covers both Atl-H and Atl-M; PM to confirm tag). No document ID. \"(NR1LD-1289)\" is an internal Jira key STLA cannot use\n3. STLA Requirement ID: Neither is an STLA requirement ID.",
     "by": "Nick",
     "at": "2026-11-26T07:28:25.228Z"
+   },
+   {
+    "id": "mx8aolkxhkqo",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-04T01:18:20.481Z"
    }
   ],
   "NR1L-1221": [
@@ -1541,6 +1547,6 @@
    }
   ]
  },
- "updated_at": "2026-12-04T01:18:16.031Z",
+ "updated_at": "2026-12-04T01:18:20.939Z",
  "updated_by": "Nick"
 }
