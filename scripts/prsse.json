@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-04T00:39:03.980Z",
+ "imported": "2026-12-04T04:14:42.448Z",
  "by": "Nick",
- "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (7).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3458,6 +3458,34 @@
   },
   "64866": {
    "status": "Analysis",
+   "spec": "CFTS_022"
+  },
+  "64898": {
+   "status": "Submitted",
+   "spec": "CFTS_009"
+  },
+  "64899": {
+   "status": "Submitted",
+   "spec": "CFTS_010"
+  },
+  "64900": {
+   "status": "Submitted",
+   "spec": "CFTS_074"
+  },
+  "64901": {
+   "status": "Submitted",
+   "spec": "CFTS_009"
+  },
+  "64902": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
+  },
+  "64903": {
+   "status": "Submitted",
+   "spec": "CFTS_022"
+  },
+  "64904": {
+   "status": "Submitted",
    "spec": "CFTS_022"
   }
  }
