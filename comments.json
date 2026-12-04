@@ -844,6 +844,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag ([Atl-H]/[Atl-M]/[Core]/[SWPack])\n4. Description: Does not name the vehicle(s) or DBC file(s) checked, does not quote requirement 5251352, and asks \"why\" instead of what is needed (correct CAN mapping, or which DBC/vehicle contains them)",
     "by": "Nick",
     "at": "2026-11-26T07:23:14.459Z"
+   },
+   {
+    "id": "mx8aohshedp6",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-04T01:18:15.569Z"
    }
   ],
   "NR1L-17876": [
@@ -1535,6 +1541,6 @@
    }
   ]
  },
- "updated_at": "2026-12-04T01:18:05.257Z",
+ "updated_at": "2026-12-04T01:18:16.031Z",
  "updated_by": "Nick"
 }
