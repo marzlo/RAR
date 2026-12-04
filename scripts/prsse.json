@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-03T09:35:47.382Z",
+ "imported": "2026-12-04T00:39:03.980Z",
  "by": "Nick",
  "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
@@ -3205,7 +3205,7 @@
    "spec": "CFTS043"
   },
   "64193": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "HUIG 4.5"
   },
   "64200": {
@@ -3233,7 +3233,7 @@
    "spec": "LVDS Atl Message Map ETM-RVCM R41.xlsx, PDT27_E2A_R5_FDCAN8.dbc"
   },
   "64423": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "CFTS048"
   },
   "64424": {
@@ -3449,15 +3449,15 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64859": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "CS.00102"
   },
   "64861": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_074"
   },
   "64866": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   }
  }
