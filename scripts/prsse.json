@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-04T04:14:42.448Z",
- "by": "Nick",
- "source": "RAR (include done) (7).csv (uploaded from the dashboard)",
+ "imported": "2026-12-07T01:27:42.339Z",
+ "by": "Melody",
+ "source": "RAR (include done) (1).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3153,7 +3153,7 @@
    "spec": "CFTS013_26PI1.5, CS.00263"
   },
   "63816": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "CS.00093"
   },
   "63823": {
@@ -3201,7 +3201,7 @@
    "spec": "Pop Up List HMI CR0003 - PU1633 & PU1634"
   },
   "64188": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS043"
   },
   "64193": {
@@ -3245,7 +3245,7 @@
    "spec": "CFTS041"
   },
   "64472": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS009"
   },
   "64475": {
@@ -3405,11 +3405,11 @@
    "spec": "CFTS_009"
   },
   "64806": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "R1LR_Atl-H_26PI1.5 Mar Release-Activation and Configuration_CFTS_044_Vehicle Controls"
   },
   "64811": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS015"
   },
   "64812": {
@@ -3417,7 +3417,7 @@
    "spec": "CFTS_022"
   },
   "64814": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64815": {
@@ -3445,7 +3445,7 @@
    "spec": "CFTS032_26PI3.5_PJ3U"
   },
   "64821": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64859": {
@@ -3485,7 +3485,7 @@
    "spec": "CFTS_022"
   },
   "64904": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   }
  }
