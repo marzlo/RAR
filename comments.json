@@ -832,6 +832,12 @@
     "text": "Shawn has posted a new response on Jira.",
     "by": "Olivia",
     "at": "2026-12-01T05:49:13.918Z"
+   },
+   {
+    "id": "mxe26xubqlkq",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Clara",
+    "at": "2026-12-08T02:07:16.691Z"
    }
   ],
   "NR1L-16996": [
@@ -1669,6 +1675,6 @@
    }
   ]
  },
- "updated_at": "2026-12-08T01:55:18.074Z",
+ "updated_at": "2026-12-08T02:07:17.124Z",
  "updated_by": "Clara"
 }
