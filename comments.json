@@ -1530,6 +1530,12 @@
     "text": "The message has been posted from RTC to JIRA",
     "by": "Nick",
     "at": "2026-12-03T01:39:36.708Z"
+   },
+   {
+    "id": "mxeapn1w24s2",
+    "text": "Please copy the new description to STLA system and update the ticket status.",
+    "by": "Joseph Lee",
+    "at": "2026-12-08T06:05:46.100Z"
    }
   ],
   "NR1LD-1639": [
@@ -1693,6 +1699,6 @@
    }
   ]
  },
- "updated_at": "2026-12-08T02:28:20.330Z",
- "updated_by": "Clara"
+ "updated_at": "2026-12-08T06:05:46.705Z",
+ "updated_by": "Joseph Lee"
 }
