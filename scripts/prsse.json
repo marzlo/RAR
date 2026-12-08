@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-07T08:52:07.720Z",
+ "imported": "2026-12-08T01:19:51.575Z",
  "by": "Melody",
- "source": "RAR (include done) (3).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (4).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3277,8 +3277,8 @@
    "spec": "CFTS0019"
   },
   "64559": {
-   "status": "RAR Rejected",
-   "spec": "VF665"
+   "status": "Submitted",
+   "spec": "VF665_V3_R2_PJ3U"
   },
   "64560": {
    "status": "Solution Proposed",
@@ -3433,7 +3433,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64818": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64819": {
@@ -3493,16 +3493,24 @@
    "spec": "CFTS026"
   },
   "64954": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CR: J3U_DCR_1_82_CR03927_LTM__MobileDrive VF: C-VF551_V3_R4_PJ3U"
   },
   "64955": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS_004"
   },
   "64956": {
    "status": "Submitted",
    "spec": "VF668_V31 Toro+Fastback Backlight Actuation Management SYS-RA-BLIGHT-359 & SYS-RA-BLIGHT-360"
+  },
+  "64960": {
+   "status": "Submitted",
+   "spec": "CFTS084"
+  },
+  "64961": {
+   "status": "Submitted",
+   "spec": "CFTS084"
   }
  }
 }
