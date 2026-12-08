@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-08T06:12:17.174Z",
+ "imported": "2026-12-08T08:26:32.650Z",
  "by": "Clara",
- "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (3).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3511,6 +3511,10 @@
   "64961": {
    "status": "Submitted",
    "spec": "CFTS084"
+  },
+  "64998": {
+   "status": "Submitted",
+   "spec": "Home Screen HMI Logic and Flow R1 SR24 Post 2A (March 17 2023).pdf"
   }
  }
 }
