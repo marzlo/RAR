@@ -652,6 +652,12 @@
     "text": "The message has been posted from RTC to JIRA",
     "by": "Nick",
     "at": "2026-12-04T03:38:44.982Z"
+   },
+   {
+    "id": "mxe2k4yko7fg",
+    "text": "The attachments have been uploaded from RTC to Jira.",
+    "by": "Clara",
+    "at": "2026-12-08T02:17:32.444Z"
    }
   ],
   "NR1LD-1298": [
@@ -1675,6 +1681,6 @@
    }
   ]
  },
- "updated_at": "2026-12-08T02:07:17.124Z",
+ "updated_at": "2026-12-08T02:17:32.888Z",
  "updated_by": "Clara"
 }
