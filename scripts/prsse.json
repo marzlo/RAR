@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-08T08:26:32.650Z",
- "by": "Clara",
- "source": "RAR (include done) (3).csv (uploaded from the dashboard)",
+ "imported": "2026-12-10T00:54:27.818Z",
+ "by": "Nick",
+ "source": "RAR (include done) (8).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2993,7 +2993,7 @@
    "spec": "CFTS009"
   },
   "61940": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "VF654"
   },
   "61964": {
@@ -3017,7 +3017,7 @@
    "spec": "CFTS057"
   },
   "62606": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS004"
   },
   "62607": {
@@ -3033,7 +3033,7 @@
    "spec": "VF551"
   },
   "62932": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS042"
   },
   "62983": {
@@ -3041,7 +3041,7 @@
    "spec": "CFTS084"
   },
   "62984": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS026"
   },
   "62985": {
@@ -3077,7 +3077,7 @@
    "spec": "SYS1_KPI_R1L-R_Rev2 - KPI-31"
   },
   "63400": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS039, VF174"
   },
   "63445": {
@@ -3109,7 +3109,7 @@
    "spec": "PDO Theme Config"
   },
   "63559": {
-   "status": "RAR Rejected",
+   "status": "Submitted",
    "spec": "CS.00038"
   },
   "63560": {
@@ -3277,7 +3277,7 @@
    "spec": "CFTS0019"
   },
   "64559": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "VF665_V3_R2_PJ3U"
   },
   "64560": {
@@ -3437,7 +3437,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64819": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS032_26PI3.5_PJ3U"
   },
   "64820": {
@@ -3449,7 +3449,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64859": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CS.00102"
   },
   "64861": {
@@ -3461,27 +3461,27 @@
    "spec": "CFTS_022"
   },
   "64898": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_009"
   },
   "64899": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_010"
   },
   "64900": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_074"
   },
   "64901": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_009"
   },
   "64902": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "64903": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "64904": {
@@ -3489,7 +3489,7 @@
    "spec": "CFTS_022"
   },
   "64953": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS026"
   },
   "64954": {
@@ -3501,19 +3501,19 @@
    "spec": "CFTS_004"
   },
   "64956": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF668_V31 Toro+Fastback Backlight Actuation Management SYS-RA-BLIGHT-359 & SYS-RA-BLIGHT-360"
   },
   "64960": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "CFTS084"
   },
   "64961": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "CFTS084"
   },
   "64998": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "Home Screen HMI Logic and Flow R1 SR24 Post 2A (March 17 2023).pdf"
   }
  }
