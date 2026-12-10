@@ -1442,6 +1442,12 @@
     "text": "RTC Ticket created（ID: 64811）",
     "by": "Nick",
     "at": "2026-12-02T05:24:54.016Z"
+   },
+   {
+    "id": "mxgxazhmj9n1",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-10T02:13:45.899Z"
    }
   ],
   "NR1LD-1610": [
@@ -1729,6 +1735,6 @@
    }
   ]
  },
- "updated_at": "2026-12-10T02:10:22.507Z",
+ "updated_at": "2026-12-10T02:13:46.346Z",
  "updated_by": "Nick"
 }
