@@ -1808,8 +1808,16 @@
     "by": "Nick",
     "at": "2026-12-10T05:26:55.410Z"
    }
+  ],
+  "NR1LD-1667": [
+   {
+    "id": "mxh4bdsxgaev",
+    "text": "RTC ticket created（ID: 65056）",
+    "by": "Nick",
+    "at": "2026-12-10T05:30:01.761Z"
+   }
   ]
  },
- "updated_at": "2026-12-10T05:26:55.863Z",
+ "updated_at": "2026-12-10T05:30:02.227Z",
  "updated_by": "Nick"
 }
