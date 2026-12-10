@@ -614,6 +614,12 @@
     "text": "Karuppiah has posted a new comment in Jira.",
     "by": "Olivia",
     "at": "2026-12-01T05:52:12.386Z"
+   },
+   {
+    "id": "mxgw2ojod7j8",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-10T01:39:18.852Z"
    }
   ],
   "NR1LD-1440": [
@@ -1699,6 +1705,6 @@
    }
   ]
  },
- "updated_at": "2026-12-08T06:05:46.705Z",
- "updated_by": "Joseph Lee"
+ "updated_at": "2026-12-10T01:39:19.325Z",
+ "updated_by": "Nick"
 }
