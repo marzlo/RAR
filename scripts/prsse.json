@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-11T00:27:59.290Z",
+ "imported": "2026-12-11T04:32:02.387Z",
  "by": "Nick",
- "source": "RAR (include done) (1).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2897,7 +2897,7 @@
    "spec": "CS.00038"
   },
   "60580": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CS.00038"
   },
   "60581": {
@@ -3349,15 +3349,15 @@
    "spec": "CFTS_085"
   },
   "64694": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64695": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64696": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS_022"
   },
   "64697": {
@@ -3373,7 +3373,7 @@
    "spec": "CFTS_085"
   },
   "64700": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS_022"
   },
   "64701": {
@@ -3533,7 +3533,7 @@
    "spec": "CFTS_019"
   },
   "65052": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_019"
   },
   "65054": {
@@ -3547,6 +3547,42 @@
   "65056": {
    "status": "Analysis",
    "spec": "CFTS057"
+  },
+  "65079": {
+   "status": "Submitted",
+   "spec": "CFTS_004"
+  },
+  "65080": {
+   "status": "Submitted",
+   "spec": "CFTS_004"
+  },
+  "65082": {
+   "status": "Submitted",
+   "spec": "CFTS057"
+  },
+  "65083": {
+   "status": "Submitted",
+   "spec": "VF465_V2_R1_PJ3U"
+  },
+  "65084": {
+   "status": "Submitted",
+   "spec": "VF465_V2_R1_PJ3U"
+  },
+  "65085": {
+   "status": "Submitted",
+   "spec": "VF465_V2_R1_PJ3U"
+  },
+  "65086": {
+   "status": "Submitted",
+   "spec": "CFTS042_26PI3.5"
+  },
+  "65087": {
+   "status": "Submitted",
+   "spec": "CFTS042_26PI3.5"
+  },
+  "65088": {
+   "status": "Submitted",
+   "spec": "CFTS042_26PI3.5"
   }
  }
 }
