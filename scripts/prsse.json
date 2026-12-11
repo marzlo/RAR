@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-10T09:40:57.201Z",
+ "imported": "2026-12-11T00:27:59.290Z",
  "by": "Nick",
- "source": "RAR (include done).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (1).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3109,7 +3109,7 @@
    "spec": "PDO Theme Config"
   },
   "63559": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "CS.00038"
   },
   "63560": {
@@ -3313,7 +3313,7 @@
    "spec": "CFTS_085"
   },
   "64684": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64685": {
@@ -3389,7 +3389,7 @@
    "spec": "CFTS_021"
   },
   "64753": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   },
   "64803": {
@@ -3397,7 +3397,7 @@
    "spec": "CFTS_015, VF230"
   },
   "64804": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   },
   "64805": {
@@ -3433,7 +3433,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64818": {
-   "status": "Solution Rejected",
+   "status": "Analysis",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64819": {
@@ -3501,11 +3501,11 @@
    "spec": "CFTS_004"
   },
   "64956": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "VF668_V31 Toro+Fastback Backlight Actuation Management SYS-RA-BLIGHT-359 & SYS-RA-BLIGHT-360"
   },
   "64960": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS084"
   },
   "64961": {
@@ -3517,35 +3517,35 @@
    "spec": "Home Screen HMI Logic and Flow R1 SR24 Post 2A (March 17 2023).pdf"
   },
   "65045": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF607_V1_R5"
   },
   "65046": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF607_V1_R5"
   },
   "65047": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF607_V1_R5"
   },
   "65050": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_019"
   },
   "65052": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_019"
   },
   "65054": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS057"
   },
   "65055": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS057"
   },
   "65056": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS057"
   }
  }
