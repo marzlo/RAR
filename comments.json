@@ -986,6 +986,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: Missing class tag ([Atl-H]/[Atl-M]/[Core]/[SWPack])\n3. STLA Requirement ID: A section number, not a requirement ID. Use the numeric ID if CS.00038 has one",
     "by": "Nick",
     "at": "2026-11-27T02:52:39.969Z"
+   },
+   {
+    "id": "mxidasnjpttq",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-11T02:29:17.071Z"
    }
   ],
   "NR1LD-928": [
@@ -1890,6 +1896,6 @@
    }
   ]
  },
- "updated_at": "2026-12-11T02:19:12.045Z",
+ "updated_at": "2026-12-11T02:29:17.528Z",
  "updated_by": "Nick"
 }
