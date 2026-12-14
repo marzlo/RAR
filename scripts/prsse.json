@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-11T04:32:02.387Z",
- "by": "Nick",
- "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
+ "imported": "2026-12-14T01:39:50.110Z",
+ "by": "Melody",
+ "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3037,7 +3037,7 @@
    "spec": "CFTS042"
   },
   "62983": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS084"
   },
   "62984": {
@@ -3077,7 +3077,7 @@
    "spec": "SYS1_KPI_R1L-R_Rev2 - KPI-31"
   },
   "63400": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS039, VF174"
   },
   "63445": {
@@ -3121,7 +3121,7 @@
    "spec": "CS.00102"
   },
   "63606": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CS.00102"
   },
   "63608": {
@@ -3321,11 +3321,11 @@
    "spec": "CFTS_085"
   },
   "64686": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64687": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64688": {
@@ -3373,7 +3373,7 @@
    "spec": "CFTS_085"
   },
   "64700": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64701": {
@@ -3401,7 +3401,7 @@
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   },
   "64805": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS_009"
   },
   "64806": {
@@ -3433,7 +3433,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64818": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64819": {
@@ -3445,7 +3445,7 @@
    "spec": "CFTS032_26PI3.5_PJ3U"
   },
   "64821": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64859": {
@@ -3505,11 +3505,11 @@
    "spec": "VF668_V31 Toro+Fastback Backlight Actuation Management SYS-RA-BLIGHT-359 & SYS-RA-BLIGHT-360"
   },
   "64960": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS084"
   },
   "64961": {
-   "status": "RAR Rejected",
+   "status": "Analysis",
    "spec": "CFTS084"
   },
   "64998": {
@@ -3549,39 +3549,39 @@
    "spec": "CFTS057"
   },
   "65079": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_004"
   },
   "65080": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_004"
   },
   "65082": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS057"
   },
   "65083": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65084": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65085": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65086": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS042_26PI3.5"
   },
   "65087": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS042_26PI3.5"
   },
   "65088": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS042_26PI3.5"
   }
  }
