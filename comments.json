@@ -1925,6 +1925,12 @@
     "text": "The message has been posted from RTC to JIRA",
     "by": "Nick",
     "at": "2026-12-11T02:36:57.969Z"
+   },
+   {
+    "id": "mxmvpvvj4ykc",
+    "text": "RTC ticket created (RAR ID: 65131)",
+    "by": "Melody",
+    "at": "2026-12-14T06:15:58.879Z"
    }
   ],
   "NR1LD-1620": [
@@ -1984,6 +1990,6 @@
    }
   ]
  },
- "updated_at": "2026-12-14T02:06:02.415Z",
+ "updated_at": "2026-12-14T06:15:59.324Z",
  "updated_by": "Melody"
 }
