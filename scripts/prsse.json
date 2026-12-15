@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-14T07:48:04.720Z",
- "by": "Melody",
- "source": "RAR (include done) (8).csv (uploaded from the dashboard)",
+ "imported": "2026-12-15T01:53:55.077Z",
+ "by": "Olivia",
+ "source": "RAR (include done) (1).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3253,7 +3253,7 @@
    "spec": "CFTS_004"
   },
   "64479": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "Media HMI Logic and Flow (R1L-R, 2026-02-09）"
   },
   "64481": {
@@ -3261,7 +3261,7 @@
    "spec": "CS.000102"
   },
   "64486": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF551_V2(DT/HDCC), VF551_V42(Promaster), VF551_V3(Fastback), VF551_V33(Toro)"
   },
   "64525": {
@@ -3285,11 +3285,11 @@
    "spec": "VF664"
   },
   "64612": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS024"
   },
   "64678": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64679": {
@@ -3297,11 +3297,11 @@
    "spec": "CFTS_015"
   },
   "64680": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64681": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64682": {
@@ -3309,7 +3309,7 @@
    "spec": "CFTS_015"
   },
   "64683": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64684": {
@@ -3317,7 +3317,7 @@
    "spec": "CFTS_022"
   },
   "64685": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64686": {
@@ -3329,7 +3329,7 @@
    "spec": "CFTS_022"
   },
   "64688": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64689": {
@@ -3357,7 +3357,7 @@
    "spec": "CFTS_022"
   },
   "64696": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64697": {
@@ -3553,7 +3553,7 @@
    "spec": "CFTS_004"
   },
   "65080": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS_004"
   },
   "65082": {
@@ -3611,6 +3611,38 @@
   "65132": {
    "status": "Submitted",
    "spec": "VF456_V3_R2"
+  },
+  "65133": {
+   "status": "Submitted",
+   "spec": "CFTS_041"
+  },
+  "65134": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
+  },
+  "65135": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
+  },
+  "65136": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
+  },
+  "65137": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
+  },
+  "65138": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
+  },
+  "65139": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
+  },
+  "65140": {
+   "status": "Submitted",
+   "spec": "CFTS044_26PI3.5"
   }
  }
 }
