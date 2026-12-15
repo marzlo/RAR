@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-15T02:04:09.480Z",
- "by": "Clara",
- "source": "RAR (include done) (4).csv (uploaded from the dashboard)",
+ "imported": "2026-12-15T05:49:30.708Z",
+ "by": "Olivia",
+ "source": "RAR (include done) (2).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3213,7 +3213,7 @@
    "spec": "SYS1_KPI_R1L-R_Rev2 -"
   },
   "64246": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS086 (LID 1.80)"
   },
   "64288": {
@@ -3513,7 +3513,7 @@
    "spec": "CFTS084"
   },
   "64998": {
-   "status": "RAR Rejected",
+   "status": "Submitted",
    "spec": "Home Screen HMI Logic and Flow R1 SR24 Post 2A (March 17 2023).pdf"
   },
   "65045": {
