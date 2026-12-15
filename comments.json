@@ -452,6 +452,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: Missing: class tag (covers both Atl-H and Atl-M; PM to confirm tag) and the document ID\n3. STLA Requirement ID: One requirement per VF is quoted by section name (\"HU Automatic Display Mode\", \"RearView image deactivation…\"), but no requirement IDs. Add the ID for each",
     "by": "Nick",
     "at": "2026-11-26T08:10:32.259Z"
+   },
+   {
+    "id": "mxo2nmly284h",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Clara",
+    "at": "2026-12-15T02:17:57.046Z"
    }
   ],
   "NR1LD-927": [
@@ -2066,6 +2072,6 @@
    }
   ]
  },
- "updated_at": "2026-12-15T02:14:28.842Z",
+ "updated_at": "2026-12-15T02:17:57.632Z",
  "updated_by": "Clara"
 }
