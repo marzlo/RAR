@@ -1778,6 +1778,12 @@
     "text": "Amanda posted the message from JIRA to RTC",
     "by": "Nick",
     "at": "2026-12-10T02:15:23.742Z"
+   },
+   {
+    "id": "mxo2wfgl7iua",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Clara",
+    "at": "2026-12-15T02:24:47.685Z"
    }
   ],
   "NR1LD-1657": [
@@ -2072,6 +2078,6 @@
    }
   ]
  },
- "updated_at": "2026-12-15T02:17:57.632Z",
+ "updated_at": "2026-12-15T02:24:48.124Z",
  "updated_by": "Clara"
 }
