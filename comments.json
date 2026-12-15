@@ -502,6 +502,12 @@
     "text": "RD needs to fill in the missing field:\n1. Summary: no class tag ([Atl-H]/[Atl-M]/[Core]/[SWPack]",
     "by": "Nick",
     "at": "2026-11-26T06:12:09.966Z"
+   },
+   {
+    "id": "mxo2j5jzfilo",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Clara",
+    "at": "2026-12-15T02:14:28.319Z"
    }
   ],
   "NR1L-7376": [
@@ -2060,6 +2066,6 @@
    }
   ]
  },
- "updated_at": "2026-12-14T07:46:52.301Z",
- "updated_by": "Melody"
+ "updated_at": "2026-12-15T02:14:28.842Z",
+ "updated_by": "Clara"
 }
