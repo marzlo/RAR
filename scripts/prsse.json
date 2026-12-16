@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-15T08:59:17.528Z",
- "by": "Clara",
- "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
+ "imported": "2026-12-16T00:29:46.033Z",
+ "by": "Nick",
+ "source": "RAR (include done) (3).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2293,7 +2293,7 @@
    "spec": "Android Auto HUIG (R12-380 / R12-390)"
   },
   "57711": {
-   "status": "Solution Accepted",
+   "status": "Closed",
    "spec": "CFTS024"
   },
   "57752": {
@@ -3361,7 +3361,7 @@
    "spec": "CFTS_022"
   },
   "64697": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS_022"
   },
   "64698": {
@@ -3513,7 +3513,7 @@
    "spec": "CFTS084"
   },
   "64998": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "Home Screen HMI Logic and Flow R1 SR24 Post 2A (March 17 2023).pdf"
   },
   "65045": {
@@ -3553,7 +3553,7 @@
    "spec": "CFTS_004"
   },
   "65080": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "CFTS_004"
   },
   "65082": {
@@ -3585,63 +3585,63 @@
    "spec": "CFTS042_26PI3.5"
   },
   "65124": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65125": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65126": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65127": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65128": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65131": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_022"
   },
   "65132": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF456_V3_R2"
   },
   "65133": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS_041"
   },
   "65134": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65135": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65136": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65137": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65138": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65139": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   },
   "65140": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
   }
  }
