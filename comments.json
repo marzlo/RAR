@@ -2262,8 +2262,16 @@
     "by": "Clara",
     "at": "2026-12-16T09:00:57.040Z"
    }
+  ],
+  "NR1LD-1724": [
+   {
+    "id": "mxpwllnk151e",
+    "text": "RTC ticket created (RAR ID: 65226)",
+    "by": "Clara",
+    "at": "2026-12-16T09:03:57.152Z"
+   }
   ]
  },
- "updated_at": "2026-12-16T09:00:57.509Z",
+ "updated_at": "2026-12-16T09:03:57.599Z",
  "updated_by": "Clara"
 }
