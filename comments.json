@@ -2075,9 +2075,15 @@
     "text": "RTC ticket created (RAR ID: 65140)",
     "by": "Melody",
     "at": "2026-12-14T07:46:51.545Z"
+   },
+   {
+    "id": "mxpfhx8wtylf",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-16T01:05:12.080Z"
    }
   ]
  },
- "updated_at": "2026-12-15T02:24:48.124Z",
- "updated_by": "Clara"
+ "updated_at": "2026-12-16T01:05:12.542Z",
+ "updated_by": "Nick"
 }
