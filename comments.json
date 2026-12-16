@@ -2254,8 +2254,16 @@
     "by": "Olivia",
     "at": "2026-12-16T08:58:57.151Z"
    }
+  ],
+  "NR1LD-1723": [
+   {
+    "id": "mxpwhqogo9v5",
+    "text": "RTC ticket created (RAR ID: 65225)",
+    "by": "Clara",
+    "at": "2026-12-16T09:00:57.040Z"
+   }
   ]
  },
- "updated_at": "2026-12-16T08:58:58.834Z",
- "updated_by": "Olivia"
+ "updated_at": "2026-12-16T09:00:57.509Z",
+ "updated_by": "Clara"
 }
