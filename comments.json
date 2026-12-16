@@ -980,6 +980,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag after [RAR]",
     "by": "Nick",
     "at": "2026-11-27T02:41:35.761Z"
+   },
+   {
+    "id": "mxpgkqbw8n30",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Olivia",
+    "at": "2026-12-16T01:35:22.700Z"
    }
   ],
   "NR1L-17548": [
@@ -2108,6 +2114,6 @@
    }
   ]
  },
- "updated_at": "2026-12-16T01:35:13.442Z",
- "updated_by": "Nick"
+ "updated_at": "2026-12-16T01:35:25.023Z",
+ "updated_by": "Olivia"
 }
