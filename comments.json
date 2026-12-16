@@ -2039,6 +2039,12 @@
     "text": "RTC ticket created (RAR ID: 65134)",
     "by": "Melody",
     "at": "2026-12-14T07:38:32.316Z"
+   },
+   {
+    "id": "mxpgo223qrfh",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-16T01:37:57.867Z"
    }
   ],
   "NR1LD-1703": [
@@ -2126,6 +2132,6 @@
    }
   ]
  },
- "updated_at": "2026-12-16T01:37:04.396Z",
+ "updated_at": "2026-12-16T01:37:58.546Z",
  "updated_by": "Nick"
 }
