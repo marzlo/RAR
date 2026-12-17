@@ -396,6 +396,12 @@
     "text": "RD need to fill in the missing field:\n1. Summary: no class tag ([Atl-H]/[Atl-M]/[Core]/[SWPack]; [Media][HMI] are topic tags) and no document ID\n3. STLA Requirement ID: A page reference, not a requirement ID.",
     "by": "Nick",
     "at": "2026-11-26T07:53:48.061Z"
+   },
+   {
+    "id": "mxqum8g932f0",
+    "text": "The message has been posted from RTC to JIRA",
+    "by": "Nick",
+    "at": "2026-12-17T00:56:13.641Z"
    }
   ],
   "NR1L-17858": [
@@ -2272,6 +2278,6 @@
    }
   ]
  },
- "updated_at": "2026-12-16T09:03:57.599Z",
- "updated_by": "Clara"
+ "updated_at": "2026-12-17T00:56:14.068Z",
+ "updated_by": "Nick"
 }
