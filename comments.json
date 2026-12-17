@@ -1418,6 +1418,12 @@
     "text": "The message has been posted from RTC to JIRA",
     "by": "Olivia",
     "at": "2026-12-16T01:44:03.484Z"
+   },
+   {
+    "id": "mxqvivymnrm2",
+    "text": "The message has been posted from JIRA to RTC",
+    "by": "Nick",
+    "at": "2026-12-17T01:21:37.102Z"
    }
   ],
   "NR1LD-1464": [
@@ -2290,6 +2296,6 @@
    }
   ]
  },
- "updated_at": "2026-12-17T01:20:45.196Z",
+ "updated_at": "2026-12-17T01:21:37.544Z",
  "updated_by": "Nick"
 }
