@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-17T00:43:41.866Z",
+ "imported": "2026-12-17T06:01:15.613Z",
  "by": "Nick",
- "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (7).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3373,7 +3373,7 @@
    "spec": "CFTS_085"
   },
   "64700": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "CFTS_022"
   },
   "64701": {
@@ -3663,6 +3663,18 @@
   "65226": {
    "status": "Analysis",
    "spec": "CFTS032 (Customizable Themes and Layout)"
+  },
+  "65251": {
+   "status": "Submitted",
+   "spec": "CFTS032 Application Framework SYSRA"
+  },
+  "65257": {
+   "status": "Submitted",
+   "spec": "CS.00102"
+  },
+  "65258": {
+   "status": "Submitted",
+   "spec": "VF673_V3"
   }
  }
 }
