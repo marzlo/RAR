@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-16T08:50:04.732Z",
- "by": "Clara",
- "source": "RAR (include done) (7).csv (uploaded from the dashboard)",
+ "imported": "2026-12-17T00:43:41.866Z",
+ "by": "Nick",
+ "source": "RAR (include done) (6).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2797,7 +2797,7 @@
    "spec": "CFTS069"
   },
   "59555": {
-   "status": "Solution Proposed",
+   "status": "Analysis",
    "spec": "HDCC/DT_VF009_V2"
   },
   "59556": {
@@ -3117,7 +3117,7 @@
    "spec": "CFTS044"
   },
   "63603": {
-   "status": "Solution Rejected",
+   "status": "Solution Proposed",
    "spec": "CS.00102"
   },
   "63606": {
@@ -3193,7 +3193,7 @@
    "spec": "Latest-R1LR_Atl-H_25PI4.5 Dec Release-Multimedia - Radio and Audio_CFTS 019_Audio Management_20251203-1112.doc and Logical Identifiers and CAN Mapping v1_80.xls"
   },
   "64164": {
-   "status": "RAR Rejected",
+   "status": "Submitted",
    "spec": "Latest-R1LR_Atl-H_25PI4.5 Dec Release-Multimedia - Radio and Audio_CFTS 019_Audio Management_20251203-1112.doc (reference: Apple Accessory Interface Specification R10)"
   },
   "64167": {
@@ -3253,7 +3253,7 @@
    "spec": "CFTS_004"
   },
   "64479": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "Media HMI Logic and Flow (R1L-R, 2026-02-09）"
   },
   "64481": {
@@ -3333,7 +3333,7 @@
    "spec": "CFTS_085"
   },
   "64689": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64690": {
@@ -3345,7 +3345,7 @@
    "spec": "CFTS_085"
   },
   "64692": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64694": {
@@ -3529,7 +3529,7 @@
    "spec": "VF607_V1_R5"
   },
   "65050": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_019"
   },
   "65052": {
@@ -3613,7 +3613,7 @@
    "spec": "VF456_V3_R2"
   },
   "65133": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_041"
   },
   "65134": {
@@ -3643,6 +3643,26 @@
   "65140": {
    "status": "Solution Proposed",
    "spec": "CFTS044_26PI3.5"
+  },
+  "65221": {
+   "status": "Analysis",
+   "spec": "CFTS020 (R1LR_Atl-H_25PI3.5_Cabin_CFTS_020 ICS and DCSD_SR26_20250909-1852)"
+  },
+  "65222": {
+   "status": "Analysis",
+   "spec": "CFTS025 Player Functions (R1LR_Atl-H_26PI2.5 Jun Release-Multimedia Radio and Audio_CFTS 025_Player Functions_20260608-1210.doc)"
+  },
+  "65224": {
+   "status": "Submitted",
+   "spec": "VF230_V1_R2_PHDCC27, HMI Settings List R1 SR25 Post R1L-R (Feb 13 2026)"
+  },
+  "65225": {
+   "status": "Analysis",
+   "spec": "VF135_V4 (Trailer Tire Pressure Monitoring System), Trailer Settings HMI Logic and Flow SR24 2Av2 (February 1, 2022)"
+  },
+  "65226": {
+   "status": "Analysis",
+   "spec": "CFTS032 (Customizable Themes and Layout)"
   }
  }
 }
