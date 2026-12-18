@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-17T09:21:19.808Z",
+ "imported": "2026-12-18T00:33:57.885Z",
  "by": "Nick",
- "source": "RAR (include done) (8).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (9).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3193,7 +3193,7 @@
    "spec": "Latest-R1LR_Atl-H_25PI4.5 Dec Release-Multimedia - Radio and Audio_CFTS 019_Audio Management_20251203-1112.doc and Logical Identifiers and CAN Mapping v1_80.xls"
   },
   "64164": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "Latest-R1LR_Atl-H_25PI4.5 Dec Release-Multimedia - Radio and Audio_CFTS 019_Audio Management_20251203-1112.doc (reference: Apple Accessory Interface Specification R10)"
   },
   "64167": {
@@ -3361,7 +3361,7 @@
    "spec": "CFTS_022"
   },
   "64697": {
-   "status": "RAR Accepted",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64698": {
@@ -3493,7 +3493,7 @@
    "spec": "CFTS026"
   },
   "64954": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CR: J3U_DCR_1_82_CR03927_LTM__MobileDrive VF: C-VF551_V3_R4_PJ3U"
   },
   "64955": {
@@ -3517,11 +3517,11 @@
    "spec": "Home Screen HMI Logic and Flow R1 SR24 Post 2A (March 17 2023).pdf"
   },
   "65045": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF607_V1_R5"
   },
   "65046": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF607_V1_R5"
   },
   "65047": {
@@ -3653,7 +3653,7 @@
    "spec": "CFTS025 Player Functions (R1LR_Atl-H_26PI2.5 Jun Release-Multimedia Radio and Audio_CFTS 025_Player Functions_20260608-1210.doc)"
   },
   "65224": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "VF230_V1_R2_PHDCC27, HMI Settings List R1 SR25 Post R1L-R (Feb 13 2026)"
   },
   "65225": {
@@ -3661,19 +3661,19 @@
    "spec": "VF135_V4 (Trailer Tire Pressure Monitoring System), Trailer Settings HMI Logic and Flow SR24 2Av2 (February 1, 2022)"
   },
   "65226": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS032 (Customizable Themes and Layout)"
   },
   "65251": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS032 Application Framework SYSRA"
   },
   "65257": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CS.00102"
   },
   "65258": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "VF673_V3"
   }
  }
