@@ -2420,8 +2420,16 @@
     "by": "Olivia",
     "at": "2026-12-22T06:23:19.720Z"
    }
+  ],
+  "NR1LD-1759": [
+   {
+    "id": "mxybif94cohs",
+    "text": "RTC ticket created (RAR ID: 65359)",
+    "by": "Olivia",
+    "at": "2026-12-22T06:23:32.536Z"
+   }
   ]
  },
- "updated_at": "2026-12-22T06:23:20.196Z",
+ "updated_at": "2026-12-22T06:23:32.996Z",
  "updated_by": "Olivia"
 }
