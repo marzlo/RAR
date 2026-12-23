@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-23T07:38:22.576Z",
+ "imported": "2026-12-23T08:57:30.156Z",
  "by": "Clara",
- "source": "RAR (include done) (8).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (9).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3433,7 +3433,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64819": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "CFTS032_26PI3.5_PJ3U"
   },
   "64820": {
