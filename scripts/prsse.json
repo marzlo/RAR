@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-22T05:41:18.211Z",
- "by": "Olivia",
- "source": "RAR (include done).csv (uploaded from the dashboard)",
+ "imported": "2026-12-23T00:54:36.761Z",
+ "by": "Nick",
+ "source": "RAR (include done) (11).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3117,7 +3117,7 @@
    "spec": "CFTS044"
   },
   "63603": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CS.00102"
   },
   "63606": {
@@ -3337,7 +3337,7 @@
    "spec": "CFTS_085"
   },
   "64690": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64691": {
@@ -3701,7 +3701,7 @@
    "spec": "CFTS085"
   },
   "65332": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS085"
   },
   "65333": {
@@ -3723,6 +3723,30 @@
   "65339": {
    "status": "Analysis",
    "spec": "VF665_V3_R2_PJ3U"
+  },
+  "65357": {
+   "status": "Analysis",
+   "spec": "VF601_V1_R3"
+  },
+  "65358": {
+   "status": "Analysis",
+   "spec": "VF601_V1_R3"
+  },
+  "65359": {
+   "status": "Analysis",
+   "spec": "VF664_V3_R2_PJ3U"
+  },
+  "65362": {
+   "status": "Analysis",
+   "spec": "VF664_V3_R2_PJ3U"
+  },
+  "65363": {
+   "status": "Analysis",
+   "spec": "CFTS_74"
+  },
+  "65364": {
+   "status": "Analysis",
+   "spec": "Media HMI Logic and Flow R1L-L (Febuary 9th, 2026)"
   }
  }
 }
