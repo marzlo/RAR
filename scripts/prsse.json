@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-23T09:22:05.271Z",
+ "imported": "2026-12-24T00:56:25.788Z",
  "by": "Nick",
- "source": "RAR (include done) (13).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (14).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -2797,7 +2797,7 @@
    "spec": "CFTS069"
   },
   "59555": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "HDCC/DT_VF009_V2"
   },
   "59556": {
@@ -3193,7 +3193,7 @@
    "spec": "Latest-R1LR_Atl-H_25PI4.5 Dec Release-Multimedia - Radio and Audio_CFTS 019_Audio Management_20251203-1112.doc and Logical Identifiers and CAN Mapping v1_80.xls"
   },
   "64164": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "Latest-R1LR_Atl-H_25PI4.5 Dec Release-Multimedia - Radio and Audio_CFTS 019_Audio Management_20251203-1112.doc (reference: Apple Accessory Interface Specification R10)"
   },
   "64167": {
@@ -3241,7 +3241,7 @@
    "spec": "CFTS_022"
   },
   "64471": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS041"
   },
   "64472": {
@@ -3437,7 +3437,7 @@
    "spec": "CFTS032_26PI3.5_PJ3U"
   },
   "64820": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CFTS032_26PI3.5_PJ3U"
   },
   "64821": {
@@ -3457,11 +3457,11 @@
    "spec": "CFTS_022"
   },
   "64898": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_009"
   },
   "64899": {
-   "status": "Analysis",
+   "status": "RAR Accepted",
    "spec": "CFTS_010"
   },
   "64900": {
@@ -3469,7 +3469,7 @@
    "spec": "CFTS_074"
   },
   "64901": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_009"
   },
   "64902": {
@@ -3557,7 +3557,7 @@
    "spec": "CFTS057"
   },
   "65083": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65084": {
@@ -3565,7 +3565,7 @@
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65085": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65086": {
@@ -3605,7 +3605,7 @@
    "spec": "CFTS_022"
   },
   "65132": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF456_V3_R2"
   },
   "65133": {
@@ -3645,15 +3645,15 @@
    "spec": "CFTS020 (R1LR_Atl-H_25PI3.5_Cabin_CFTS_020 ICS and DCSD_SR26_20250909-1852)"
   },
   "65222": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS025 Player Functions (R1LR_Atl-H_26PI2.5 Jun Release-Multimedia Radio and Audio_CFTS 025_Player Functions_20260608-1210.doc)"
   },
   "65224": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF230_V1_R2_PHDCC27, HMI Settings List R1 SR25 Post R1L-R (Feb 13 2026)"
   },
   "65225": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF135_V4 (Trailer Tire Pressure Monitoring System), Trailer Settings HMI Logic and Flow SR24 2Av2 (February 1, 2022)"
   },
   "65226": {
@@ -3713,31 +3713,31 @@
    "spec": "Vehicle_Setup_Management_VF230_V1_R5"
   },
   "65337": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF665_V3_R2_PJ3U"
   },
   "65338": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF665_V3_R2_PJ3U"
   },
   "65339": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF665_V3_R2_PJ3U"
   },
   "65357": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF601_V1_R3"
   },
   "65358": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF601_V1_R3"
   },
   "65359": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF664_V3_R2_PJ3U"
   },
   "65362": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "VF664_V3_R2_PJ3U"
   },
   "65363": {
@@ -3749,7 +3749,7 @@
    "spec": "Media HMI Logic and Flow R1L-L (Febuary 9th, 2026)"
   },
   "65384": {
-   "status": "Submitted",
+   "status": "Analysis",
    "spec": "CR: J3U_DCR_1_88_CR03946_LTM__MobileDrive VF: C-VF560_V3_R4_PJ3U"
   }
  }
