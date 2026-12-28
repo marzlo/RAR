@@ -2763,12 +2763,6 @@
   ],
   "NR1LD-1784": [
    {
-    "id": "my73c5e6u134",
-    "text": "RTC ticket created (RAR ID:65437)",
-    "by": "Melody",
-    "at": "2026-12-28T09:44:38.478Z"
-   },
-   {
     "id": "my73jbmjns66",
     "text": "RTC ticket created (RAR ID:65441)",
     "by": "Melody",
@@ -2808,6 +2802,6 @@
    }
   ]
  },
- "updated_at": "2026-12-28T09:50:13.800Z",
+ "updated_at": "2026-12-28T09:50:28.278Z",
  "updated_by": "Melody"
 }
