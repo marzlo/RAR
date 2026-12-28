@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-28T01:38:27.729Z",
+ "imported": "2026-12-28T06:02:34.410Z",
  "by": "Olivia",
- "source": "RAR (include done).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (1).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3289,7 +3289,7 @@
    "spec": "VF664"
   },
   "64612": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "CFTS024"
   },
   "64678": {
@@ -3413,7 +3413,7 @@
    "spec": "CFTS015"
   },
   "64812": {
-   "status": "Solution Proposed",
+   "status": "Solution Accepted",
    "spec": "CFTS_022"
   },
   "64814": {
