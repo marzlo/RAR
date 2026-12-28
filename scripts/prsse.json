@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-24T05:17:58.463Z",
- "by": "Nick",
- "source": "RAR (include done) (15).csv (uploaded from the dashboard)",
+ "imported": "2026-12-28T01:38:27.729Z",
+ "by": "Olivia",
+ "source": "RAR (include done).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3008,6 +3008,10 @@
    "status": "Closed",
    "spec": "CFTS042"
   },
+  "62439": {
+   "status": "Solution Proposed",
+   "spec": "KPI"
+  },
   "62486": {
    "status": "RAR Rejected",
    "spec": "CS.00102"
@@ -3751,6 +3755,14 @@
   "65384": {
    "status": "Analysis",
    "spec": "CR: J3U_DCR_1_88_CR03946_LTM__MobileDrive VF: C-VF560_V3_R4_PJ3U"
+  },
+  "65402": {
+   "status": "Submitted",
+   "spec": "VF601_V1_R3"
+  },
+  "65403": {
+   "status": "Submitted",
+   "spec": "CS00102"
   }
  }
 }
