@@ -2753,8 +2753,15 @@
     "at": "2026-12-28T09:40:43.018Z"
    }
   ],
-  "NR1LD-1778": []
+  "NR1LD-1778": [
+   {
+    "id": "my739s6prd25",
+    "text": "RTC ticket created (RAR ID: 65436)",
+    "by": "Olivia",
+    "at": "2026-12-28T09:42:48.049Z"
+   }
+  ]
  },
- "updated_at": "2026-12-28T09:42:39.959Z",
+ "updated_at": "2026-12-28T09:42:48.866Z",
  "updated_by": "Olivia"
 }
