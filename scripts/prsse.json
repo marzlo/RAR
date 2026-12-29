@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-29T05:28:09.747Z",
+ "imported": "2026-12-29T08:17:09.269Z",
  "by": "Clara",
- "source": "RAR (include done) (11).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (12).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3401,7 +3401,7 @@
    "spec": "Personal Account HMI Logic and Flow R1L-R (February 10 2026).pdf"
   },
   "64805": {
-   "status": "Solution Proposed",
+   "status": "Solution Accepted",
    "spec": "CFTS_009"
   },
   "64806": {
@@ -3549,7 +3549,7 @@
    "spec": "CFTS057"
   },
   "65079": {
-   "status": "Solution Proposed",
+   "status": "Solution Accepted",
    "spec": "CFTS_004"
   },
   "65080": {
@@ -3729,7 +3729,7 @@
    "spec": "VF665_V3_R2_PJ3U"
   },
   "65357": {
-   "status": "Solution Proposed",
+   "status": "Solution Accepted",
    "spec": "VF601_V1_R3"
   },
   "65358": {
@@ -3815,6 +3815,10 @@
   "65442": {
    "status": "Solution Proposed",
    "spec": "VF560_V3_R3_PJ3U"
+  },
+  "65449": {
+   "status": "Submitted",
+   "spec": "CFTS024 (SR26_CR0002, 26PI2.5 WS 4137923, section 1.5 HU Satellite Audio)"
   }
  }
 }
