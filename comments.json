@@ -2882,8 +2882,16 @@
     "by": "Clara",
     "at": "2026-12-29T05:34:56.975Z"
    }
+  ],
+  "NR1LD-1787": [
+   {
+    "id": "my89zq7e3ca4",
+    "text": "missing the STLA requirement ID.",
+    "by": "Olivia",
+    "at": "2026-12-29T05:38:42.410Z"
+   }
   ]
  },
- "updated_at": "2026-12-29T05:34:57.729Z",
- "updated_by": "Clara"
+ "updated_at": "2026-12-29T05:38:42.965Z",
+ "updated_by": "Olivia"
 }
