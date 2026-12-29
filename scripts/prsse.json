@@ -1,5 +1,5 @@
 {
- "imported": "2026-12-29T08:17:09.269Z",
+ "imported": "2026-12-29T09:13:30.610Z",
  "by": "Clara",
  "source": "RAR (include done) (12).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
@@ -3819,6 +3819,10 @@
   "65449": {
    "status": "Submitted",
    "spec": "CFTS024 (SR26_CR0002, 26PI2.5 WS 4137923, section 1.5 HU Satellite Audio)"
+  },
+  "65450": {
+   "status": "Submitted",
+   "spec": "CFTS_41"
   }
  }
 }
