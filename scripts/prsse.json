@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-29T01:26:06.679Z",
+ "imported": "2026-12-29T05:28:09.747Z",
  "by": "Clara",
- "source": "RAR (include done) (10).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (11).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3285,7 +3285,7 @@
    "spec": "VF665_V3_R2_PJ3U"
   },
   "64560": {
-   "status": "Solution Proposed",
+   "status": "Solution Accepted",
    "spec": "VF664"
   },
   "64612": {
@@ -3613,7 +3613,7 @@
    "spec": "VF456_V3_R2"
   },
   "65133": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS_041"
   },
   "65134": {
@@ -3657,7 +3657,7 @@
    "spec": "VF230_V1_R2_PHDCC27, HMI Settings List R1 SR25 Post R1L-R (Feb 13 2026)"
   },
   "65225": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "VF135_V4 (Trailer Tire Pressure Monitoring System), Trailer Settings HMI Logic and Flow SR24 2Av2 (February 1, 2022)"
   },
   "65226": {
