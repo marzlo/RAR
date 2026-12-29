@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-28T09:52:47.062Z",
- "by": "Melody",
- "source": "RAR (include done) (12).csv (uploaded from the dashboard)",
+ "imported": "2026-12-29T01:26:06.679Z",
+ "by": "Clara",
+ "source": "RAR (include done) (10).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3117,7 +3117,7 @@
    "spec": "CS.00038"
   },
   "63560": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CFTS044"
   },
   "63603": {
@@ -3373,7 +3373,7 @@
    "spec": "CFTS_085"
   },
   "64699": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "CFTS_085"
   },
   "64700": {
@@ -3385,7 +3385,7 @@
    "spec": "CFTS_085"
   },
   "64702": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "CFTS_085"
   },
   "64703": {
@@ -3757,11 +3757,11 @@
    "spec": "CR: J3U_DCR_1_88_CR03946_LTM__MobileDrive VF: C-VF560_V3_R4_PJ3U"
   },
   "65402": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "VF601_V1_R3"
   },
   "65403": {
-   "status": "Submitted",
+   "status": "RAR Rejected",
    "spec": "CS00102"
   },
   "65427": {
@@ -3779,6 +3779,42 @@
   "65431": {
    "status": "Submitted",
    "spec": "CFTS_022"
+  },
+  "65433": {
+   "status": "Submitted",
+   "spec": "VF603_V1_R3"
+  },
+  "65434": {
+   "status": "Submitted",
+   "spec": "VF560_V3_R3_PJ3U"
+  },
+  "65436": {
+   "status": "Submitted",
+   "spec": "VF560_V3_R3_PJ3U"
+  },
+  "65437": {
+   "status": "Analysis",
+   "spec": "VF234_V2_R1_PJ3U"
+  },
+  "65438": {
+   "status": "Submitted",
+   "spec": "VF560_V3_R3_PJ3U"
+  },
+  "65439": {
+   "status": "Submitted",
+   "spec": "VF560_V3_R3_PJ3U"
+  },
+  "65440": {
+   "status": "RAR Rejected",
+   "spec": "VF560_V3_R3_PJ3U"
+  },
+  "65441": {
+   "status": "Submitted",
+   "spec": "VF234_V2_R1_PJ3U"
+  },
+  "65442": {
+   "status": "Solution Proposed",
+   "spec": "VF560_V3_R3_PJ3U"
   }
  }
 }
