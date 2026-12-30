@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-30T00:41:32.692Z",
+ "imported": "2026-12-30T05:14:27.049Z",
  "by": "Nick",
- "source": "RAR (include done) (16).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (17).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3009,7 +3009,7 @@
    "spec": "CFTS042"
   },
   "62439": {
-   "status": "Solution Proposed",
+   "status": "Solution Rejected",
    "spec": "KPI"
   },
   "62486": {
@@ -3373,7 +3373,7 @@
    "spec": "CFTS_085"
   },
   "64699": {
-   "status": "RAR Rejected",
+   "status": "Submitted",
    "spec": "CFTS_085"
   },
   "64700": {
@@ -3385,7 +3385,7 @@
    "spec": "CFTS_085"
   },
   "64702": {
-   "status": "RAR Rejected",
+   "status": "Submitted",
    "spec": "CFTS_085"
   },
   "64703": {
