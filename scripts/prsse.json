@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-29T09:13:30.610Z",
- "by": "Clara",
- "source": "RAR (include done) (12).csv (uploaded from the dashboard)",
+ "imported": "2026-12-30T00:41:32.692Z",
+ "by": "Nick",
+ "source": "RAR (include done) (16).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3345,7 +3345,7 @@
    "spec": "CFTS_085"
   },
   "64691": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_085"
   },
   "64692": {
@@ -3449,7 +3449,7 @@
    "spec": "CFTS012_26PI3.5_PJ3U"
   },
   "64859": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CS.00102"
   },
   "64861": {
@@ -3489,7 +3489,7 @@
    "spec": "CFTS_022"
   },
   "64953": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "CFTS026"
   },
   "64954": {
@@ -3669,7 +3669,7 @@
    "spec": "CFTS032 Application Framework SYSRA"
   },
   "65257": {
-   "status": "Solution Proposed",
+   "status": "Closed",
    "spec": "CS.00102"
   },
   "65258": {
