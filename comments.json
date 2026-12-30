@@ -2927,9 +2927,15 @@
     "text": "The message has been posted from RTC to JIRA.",
     "by": "Nick",
     "at": "2026-12-30T03:08:26.951Z"
+   },
+   {
+    "id": "my9vh19cmnwy",
+    "text": "The message has been posted from JIRA to RTC.",
+    "by": "Nick",
+    "at": "2026-12-30T08:27:48.000Z"
    }
   ]
  },
- "updated_at": "2026-12-30T08:13:10.843Z",
+ "updated_at": "2026-12-30T08:27:48.462Z",
  "updated_by": "Nick"
 }
