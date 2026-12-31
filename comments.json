@@ -2985,15 +2985,8 @@
     "at": "2026-12-31T01:49:56.928Z"
    }
   ],
-  "NR1LD-1629": [
-   {
-    "id": "myawpt49l2b6",
-    "text": "DS Updated 12/30/2026:\nThe LID 1.80 already maps Default_App_Request to GLOB_TLM but ALSO to TELEMATIC_VEHICLE_SETUP.RestoreDefaultSettingReq.\nThe DBC of 2A on J3U have RestoreApp also as a reciever",
-    "by": "Nick",
-    "at": "2026-12-31T01:50:23.145Z"
-   }
-  ]
+  "NR1LD-1629": []
  },
- "updated_at": "2026-12-31T01:50:23.701Z",
+ "updated_at": "2026-12-31T01:50:28.377Z",
  "updated_by": "Nick"
 }
