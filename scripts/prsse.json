@@ -1,7 +1,7 @@
 {
- "imported": "2026-12-30T08:58:07.661Z",
+ "imported": "2026-12-31T00:50:48.296Z",
  "by": "Nick",
- "source": "RAR (include done) (19).csv (uploaded from the dashboard)",
+ "source": "RAR (include done) (20).csv (uploaded from the dashboard)",
  "note": "Only the IDs used by the dashboard.",
  "items": {
   "53722": {
@@ -3389,7 +3389,7 @@
    "spec": "CFTS_085"
   },
   "64703": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_021"
   },
   "64803": {
@@ -3477,11 +3477,11 @@
    "spec": "CFTS_009"
   },
   "64902": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_022"
   },
   "64903": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "CFTS_022"
   },
   "64904": {
@@ -3573,15 +3573,15 @@
    "spec": "VF465_V2_R1_PJ3U"
   },
   "65086": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS042_26PI3.5"
   },
   "65087": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS042_26PI3.5"
   },
   "65088": {
-   "status": "Analysis",
+   "status": "RAR Rejected",
    "spec": "CFTS042_26PI3.5"
   },
   "65124": {
@@ -3689,19 +3689,19 @@
    "spec": "CFTS085"
   },
   "65328": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_069"
   },
   "65329": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS085"
   },
   "65330": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS085"
   },
   "65331": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS085"
   },
   "65332": {
@@ -3709,7 +3709,7 @@
    "spec": "CFTS085"
   },
   "65333": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS085"
   },
   "65336": {
@@ -3745,7 +3745,7 @@
    "spec": "VF664_V3_R2_PJ3U"
   },
   "65363": {
-   "status": "Analysis",
+   "status": "Solution Proposed",
    "spec": "CFTS_74"
   },
   "65364": {
@@ -3821,7 +3821,7 @@
    "spec": "CFTS024 (SR26_CR0002, 26PI2.5 WS 4137923, section 1.5 HU Satellite Audio)"
   },
   "65450": {
-   "status": "Submitted",
+   "status": "Solution Proposed",
    "spec": "CFTS_41"
   }
  }
